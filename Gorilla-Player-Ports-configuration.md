@@ -1,9 +1,14 @@
-**IMPORTANT: In order to work properly Gorilla auto discovery must be connected to the same network if your device is on another one then it won't work!**
-
 By default Gorilla should accept connections from any ip address. 
 
 Also by default Gorilla uses ports **8080** and **14578**. 
-The latter is for server node discovery, using UDP. 
+The latter is for server node discovery, using UDP.
+
+***
+
+**IMPORTANT: In order to work properly Gorilla auto discovery must be connected to the same network if your device is on another one then it won't work!**
+
+***
+ 
 The easiest way to change the port is to edit:
 
 
