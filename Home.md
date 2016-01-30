@@ -7,3 +7,6 @@
 
 ## How To:
 * [Gorilla Player ports configuration](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
+
+## Reference
+* [Gorilla SDK](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-SDK)
