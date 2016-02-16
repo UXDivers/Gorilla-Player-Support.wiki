@@ -1,4 +1,5 @@
 ## Gorilla Player SDK usage
+For more info please see this [Gorilla SDK question](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/issues/20).
 
 ### Why the SDK ?
 
