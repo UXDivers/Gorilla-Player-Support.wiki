@@ -49,12 +49,12 @@ You will find those dll from the Player installation folder where Gorilla Sample
 
 
 
-3. Next thing will be to add Gorilla.json -I'm attaching that file for you-
+3. Next thing will be to add [**Gorilla.json**](https://goo.gl/JI0pYn) - Download the file from that link and add it to your PCL folder.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695781/56d5c9d8-c737-11e5-8a8c-54e08a587fc0.png)
 
 
-...also I attached the SampleData.json file I'm using so you will need less work to do to make Grial previewed ;)
+...also you will need the [**SampleData.json**](https://goo.gl/oW7FBK) file used to feed the app UI with data.
 
 4. Now it is time to add some code on MainActivity.cs to allow Gorilla to preview things:
 
