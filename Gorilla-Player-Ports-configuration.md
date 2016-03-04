@@ -1,6 +1,6 @@
 By default Gorilla should accept connections from any ip address. 
 
-Also by default Gorilla uses ports **8080** and **14578**. 
+Also by default Gorilla uses ports **9014** and **14578**. 
 The latter is for server node discovery, using UDP.
 
 ***
@@ -28,7 +28,7 @@ This serverName is just a friendly name for your Gorilla server, it is not relat
 In order to change the port you should add a port as follows:
 
 ~~~
-{"serverName":"Gorilla on <YOUR_COMPUTER_NAME>", "port":8080}
+{"serverName":"Gorilla on <YOUR_COMPUTER_NAME>", "port":8081}
 ~~~
 
 If you want to change the discovery port too you should use:
