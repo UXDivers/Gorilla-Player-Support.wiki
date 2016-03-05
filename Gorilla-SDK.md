@@ -103,6 +103,7 @@ And comment the default `LoadApplication(new App());` Call.
 ### Things to keep in mind
 
 * Gorilla Player app must be running on your machine. You can validate this by verifying that you can see the gorilla icon in your system tray.
+
 ![image](https://cloud.githubusercontent.com/assets/15996999/13547392/d17df672-e2af-11e5-920f-06cb9919bc2e.png)
 
 * Make sure your Gorilla Player is connected to the same Gorilla Server as seen in the system tray. 
