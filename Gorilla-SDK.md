@@ -28,7 +28,7 @@ To allow Gorilla to parse your custom renderers, this is what you need to do:
 Gorilla only understands XAML, therefore for point **a)** above, you may need to instruct Gorilla that a new assembly/namespaces is available and he can use it. You can do this using **Gorilla.json** file. 
 
 Using the **Gorilla.json** file is simple:
-* Download the sample file from here ## <Insert Link Here>
+* Download the [**Gorilla.json** sample file](https://goo.gl/JI0pYn)
 * Add the **Gorilla.json** file to your xamarin forms project 
 * Update the **Gorilla.json** file to include all new assemblies that the Gorilla player must know about. 
 
@@ -98,3 +98,19 @@ And comment the default `LoadApplication(new App());` Call.
 7. Then simply start by choosing your XAML file:
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695799/96a94904-c737-11e5-8181-d07e18053a96.png)
+
+
+### Things to keep in mind
+
+* Gorilla Player app must be running on your machine. You can validate this by verifying that you can see the gorilla icon in your system tray.
+![image](https://cloud.githubusercontent.com/assets/15996999/13547392/d17df672-e2af-11e5-920f-06cb9919bc2e.png)
+
+* Make sure your Gorilla Player is connected to the same Gorilla Server as seen in the system tray. 
+* Ensure that your IDE is in connected state. If you are using Visual Studio you can check this from Gorilla Player Status Window. You can open this window from View/Other Windows/ Gorilla Player Status 
+Click on Connect if not already in connected state:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/13547395/005302e4-e2b0-11e5-813b-df8ab00f5edc.png)
+
+![image](https://cloud.githubusercontent.com/assets/15996999/13547405/21d1f54c-e2b0-11e5-84b6-098ce5319bce.png)
+
+That's all you are good to go. Fire up your app on simulator, it will show the Gorilla Player UI, connect to gorilla server & edit your XAML in your favourite IDE. Notice how Gorilla can now also preview your custom controls & custom renderer changes too. 
