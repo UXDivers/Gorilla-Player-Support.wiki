@@ -5,13 +5,13 @@ For more info please see this [Gorilla SDK question](https://github.com/UXDivers
 
 Gorilla Player focuses on XAML and in particular Xamarin Forms XAML. This is the only thing he understands, rest everything he cannot understand and will tend to ignore it.
 
-That is what happens with custom renderers. Out of the box, Gorilla cannot parse what is there in your custom renderer & thus will ignore it. In order to fix this and to allow Gorilla to learn new tricks, you will need to instruct him with a few changes that he will need to process the preview.
+That is what happens with custom renderers. Out of the box, Gorilla cannot parse what is there in your custom renderer and thus will ignore it. In order to fix this and to allow Gorilla to learn new tricks, you will need to instruct him with a few changes that he will need to process the preview.
 
 To allow Gorilla to parse your custom renderers, this is what you need to do:
 
 1. The most important thing to do is to make Gorilla Player part of your application. So far you may have worked with the player as a standalone application to preview your changes, in order for Gorilla to also preview the changes from your custom renderers, it has to be a part of your application. 
 
-2. In order to make Gorilla player part of your application, the very first thing you need to do is to add the player assemblies in your Xamarin.iOS & Xamarin.Android projects. This is explained in detail with an example below. 
+2. In order to make Gorilla player part of your application, the very first thing you need to do is to add the player assemblies in your Xamarin.iOS and Xamarin.Android projects. This is explained in detail with an example below. 
 
 3. Based on your scenario, there are 3 different options you can choose from. 
 
@@ -21,7 +21,7 @@ To allow Gorilla to parse your custom renderers, this is what you need to do:
 
     **b)** If the functionality is a custom renderer, you will need to add the Gorilla player DLLs to your xamarin.iOS/ Xamarin/Android project. This is depicted below with an example.
 
-    **c)** If the new functionality is some custom Android style sheet defined in the Styles.xml, you will need to define those customizations in the Android project & also make sure the android project has the Gorilla Player DLLs added to it. 
+    **c)** If the new functionality is some custom Android style sheet defined in the Styles.xml, you will need to define those customizations in the Android project and also make sure the android project has the Gorilla Player DLLs added to it. 
 
 2. Instruct Gorilla that the specific functionality is available. You can do this by using the **Gorilla.json** file. 
 
@@ -46,7 +46,7 @@ For options b) or c) there is nothing to inform to Gorilla Player, only adding t
 
 ##Integrating Gorilla SDK on a project: a real case scenario
 
-In this case we are going to add Gorilla Player as part of our Grial Kit application. SO it can make use of custom controls & custom renderers & preview them on design time. 
+In this case we are going to add Gorilla Player as part of our Grial Kit application. SO it can make use of custom controls and custom renderers and preview them on design time. 
 
 
 
@@ -64,7 +64,7 @@ You will find those DLLs in the Player installation folder where Gorilla Samples
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695779/3781aa0c-c737-11e5-9383-6a9bf3200705.png)
 
 
-Note: Use the common & iOS DLLs in your Xamarin.iOS project
+Note: Use the common and iOS DLLs in your Xamarin.iOS project
 
 
 3. Next thing will be to add [**Gorilla.json**](https://goo.gl/JI0pYn) - Download the file from that link and add it to your PCL folder.
@@ -87,7 +87,7 @@ LoadApplication (Player.Droid.Player.CreateApplication(ApplicationContext, new P
 
 And comment the default `LoadApplication(new App());` Call. 
 
-5. Next step is to compile and deploy Gorilla Player using latest version you downloaded, to your devices! After that everything should be ready. Simply build & deploy your Xamarin.iOS/ Xamarin.Android project & deploy them on Simulators or devices of your choice. Since the project now contain the Gorilla Player SDK DLLs, you will see the Gorilla Player UI running within your application on simulators. 
+5. Next step is to compile and deploy Gorilla Player using latest version you downloaded, to your devices! After that everything should be ready. Simply build and deploy your Xamarin.iOS/ Xamarin.Android project and deploy them on Simulators or devices of your choice. Since the project now contain the Gorilla Player SDK DLLs, you will see the Gorilla Player UI running within your application on simulators. 
 
 6. Now everything should be in place so next thing to do is just to Run Grial Project, then you will see Gorilla Player, make sure to select Gorilla server:
 
@@ -114,4 +114,4 @@ Click on Connect if not already in connected state:
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/13547405/21d1f54c-e2b0-11e5-84b6-098ce5319bce.png)
 
-That's all you are good to go. Fire up your app on simulator, it will show the Gorilla Player UI, connect to gorilla server & edit your XAML in your favourite IDE. Notice how Gorilla can now also preview your custom controls & custom renderer changes too. 
+That's all you are good to go. Fire up your app on simulator, it will show the Gorilla Player UI, connect to gorilla server and edit your XAML in your favourite IDE. Notice how Gorilla can now also preview your custom controls and custom renderer changes too. 
