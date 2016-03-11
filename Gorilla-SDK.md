@@ -3,9 +3,9 @@ For more info please see this [Gorilla SDK question](https://github.com/UXDivers
 
 ### Why the SDK ?
 
-Gorilla Player focuses on XAML and in particular Xamarin Forms XAML. This is the only thing he understands, rest everything he cannot understand & will tend to ignore it.
+Gorilla Player focuses on XAML and in particular Xamarin Forms XAML. This is the only thing he understands, rest everything he cannot understand and will tend to ignore it.
 
-That is what happens with custom renderers. Out of the box, Gorilla cannot parse what is there in your custom renderer & thus will ignore it. In order to fix this & to allow Gorilla to learn new tricks, you will need to instruct him with a few changes that he will need to process the preview.
+That is what happens with custom renderers. Out of the box, Gorilla cannot parse what is there in your custom renderer & thus will ignore it. In order to fix this and to allow Gorilla to learn new tricks, you will need to instruct him with a few changes that he will need to process the preview.
 
 To allow Gorilla to parse your custom renderers, this is what you need to do:
 
