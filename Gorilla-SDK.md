@@ -79,10 +79,16 @@ Note: Use the common and iOS DLLs in your Xamarin.iOS project
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695784/67b18cd8-c737-11e5-9e57-6e65a40fdb9d.png)
 
-Simply add this line:
+Simply add this line on Android:
 
 ~~~
-LoadApplication (Player.Droid.Player.CreateApplication(ApplicationContext, new Player.Config("Good Gorilla")));
+LoadApplication (UXDivers.Artina.Player.Droid.Player.CreateApplication(ApplicationContext, new UXDivers.Artina.Player.Config("Good Gorilla")));
+~~~
+
+...and this line on iOS:
+
+~~~
+LoadApplication (UXDivers.Artina.Player.iOS.Player.CreateApplication( new  UXDivers.Artina.Player.Config("Good Gorilla")));
 ~~~
 
 And comment the default `LoadApplication(new App());` Call. 
