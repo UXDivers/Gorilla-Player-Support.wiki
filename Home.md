@@ -6,7 +6,7 @@
 
 
 ## Getting Started:
-* Installation
+* Installation Overview
  * Installing on Desktop
  * Installing on Devices 
 
