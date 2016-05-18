@@ -13,10 +13,15 @@ The Player should be deployed to your device and start.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/15378067/9a9494c4-1d36-11e6-8b33-7f2774837ec4.png)
 
-By default Gorilla listens to **:8080** port.
+By default Gorilla listens to **:9014** and **:14578** ports.
+To get more info about ports configuration please refer to: 
+
+[/UXDivers/Gorilla-Player-Support/wiki/Gorilla-Player-Ports-configuration](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-Player-Ports-configuration)
 
 Once the connection is established you will have everything needed to preview on that device. Repeat the process for every device you will be using for your app development and testing.
 
-For more info please check the followig video:
+
+
+For more information please check the following video:
 
 https://youtu.be/2smWmaWaiPA
