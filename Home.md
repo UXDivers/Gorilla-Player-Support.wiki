@@ -6,7 +6,7 @@
 
 
 ## Getting Started:
-* Installation Overview
+* [Instalation Overview](/Gorilla-Player-Support/Installation-Overview)
  * Installing on Desktop
  * Installing on Devices 
 
