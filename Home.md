@@ -9,6 +9,9 @@
 * A: https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-logs-location
 
 ## How To:
+* Installation
+** Installing on Desktop
+** Installing on Devices 
 * [Gorilla Player ports configuration](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Reference
