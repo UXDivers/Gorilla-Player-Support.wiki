@@ -54,3 +54,26 @@ Read and accept our EULA in order to continue installation:
 Select the options you would like to install and change paths if necessary.
 
 > **Note**: Make sure Xamarin Studio is closed before you try to install the addin! Otherwise the addin won't be installed.
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377863/39932ea2-1d35-11e6-8cf8-fb4be5f6007b.png)
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377875/4c5fc6da-1d35-11e6-8af8-1ae0110c2194.png)
+
+Now everything is in place, you will need to login to Gorilla Player. An internet connection will be needed.
+
+* Use the email address you registered for Gorilla Player subscription
+* You should have received an email with the needed password to login, copy the password and paste it on the password field
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377897/77d2358c-1d35-11e6-87bd-46467dc3ec36.png)
+
+Once logged in you will see a notification on the taskbar telling Gorilla is ready:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377907/90b7f3de-1d35-11e6-9513-e565f45bf19f.png)
+
+Locating Gorilla Player on the task bar is simple, just click on the "Show hidden icons" button on the taskbar and find Gorilla's icon:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377916/a6f77f98-1d35-11e6-9187-5f45e715e15a.png)
+
+Right click on Gorilla's icon to get more options:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/15377941/c340a332-1d35-11e6-9c69-decb53848a68.png)
