@@ -4,15 +4,28 @@
 
 ![g3337](https://cloud.githubusercontent.com/assets/15996999/11622510/37291994-9ca5-11e5-9c8f-40028f30a8b5.png)
 
-## FAQs
-* Q: Where can I find the Gorilla log files?
-* A: https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-logs-location
+
+## Getting Started:
+* Installation
+ * Installing on Desktop
+ * Installing on Devices 
 
 ## How To:
-* Installation
-** Installing on Desktop
-** Installing on Devices 
+* Previewing
+ * Working with images
+ * Working with resources
+ * Working with sample data
+ * Working with Gorilla SDK
+ * Working with views
 * [Gorilla Player ports configuration](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
+
+## Troubleshooting
+ * Cannot connect to xamarin studio
+ * Firewall issues
+
+## FAQs
+ * Q: Where can I find the Gorilla log files?
+ * A: https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-logs-location
 
 ## Reference
 * [Gorilla SDK](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-SDK)
