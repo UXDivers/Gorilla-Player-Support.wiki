@@ -52,8 +52,9 @@ The example defines that the BindingContext of the page SampleDataFilePage.xaml 
 
 The XAML page can be identified by specifying:
 
-the file name (like SampleDataFilePage.xaml) or
-the path to the file relative to the project.
+* the file name (like SampleDataFilePage.xaml) or
+* the path to the file relative to the project.
+
 For example, if the file SampleDataFilePage.xaml is within directories:
 
 Samples/SampleData of the project, you can name the property Samples/SampleData/SampleDataFilePage.xaml or SampleDataFilePage.xaml.
@@ -139,8 +140,8 @@ In the following example an array of strings is instantiated and later bound to 
 
 Using a similar approach you can use your own custom made classes. In order to do so you need to:
 
-define a xml namespace to point where your classes are defined, similar to the xmlns:sys in the example
-define the assembly as a known assembly **(@ToDo: ADD LINK)**
-the assembly must be available at runtime, so you probably will need to use our SDK
+* define a xml namespace to point where your classes are defined, similar to the xmlns:sys in the example
+* define the assembly as a known assembly **(@ToDo: ADD LINK)**
+* the assembly must be available at runtime, so you probably will need to use our SDK
 
 [![image](https://cloud.githubusercontent.com/assets/15996999/15627980/0efda4ea-24cb-11e6-8b46-6850e46c877d.png)](https://youtu.be/uL7_Kb4kmVM)
