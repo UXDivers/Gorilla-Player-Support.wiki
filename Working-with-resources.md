@@ -72,3 +72,7 @@ Gorilla Player allows previewing images resources without any additional step:
   <Image Source="{ StaticResource HamburguerIcon }" />
   <Image Source="{ StaticResource WelcomeBackgroundImage }" />
 ~~~
+
+## Global resources (@ToDo)
+
+## Local resources (@ToDo)
