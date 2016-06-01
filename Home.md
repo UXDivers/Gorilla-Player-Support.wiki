@@ -11,12 +11,12 @@
  * [Installing on Devices](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Devices)
 
 ## How To:
-* [Previewing]()
+* [Previewing](/UXDivers/Gorilla-Player-Support/wiki/Previewing)
  * [Working with images](/UXDivers/Gorilla-Player-Support/wiki/Working-with-images)
- * [Working with resources]()
- * [Working with sample data]()
- * [Working with Gorilla SDK]()
- * Working with views
+ * [Working with resources](/UXDivers/Gorilla-Player-Support/wiki/Working-with-resources)
+ * [Working with sample data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-sample-data)
+ * [Working with Gorilla SDK](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK)
+ * [Working with views](/UXDivers/Gorilla-Player-Support/wiki/Working-with-views)
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
