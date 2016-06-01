@@ -17,6 +17,7 @@
  * [Working with sample data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-sample-data)
  * [Working with Gorilla SDK](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK)
  * [Working with views](/UXDivers/Gorilla-Player-Support/wiki/Working-with-views)
+* [Interacting with Xamarin Studio and Gorilla Player](/UXDivers/Gorilla-Player-Support/wiki/Interacting-with-Xamarin-Studio)
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
