@@ -11,13 +11,13 @@
  * [Installing on Devices](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Devices)
 
 ## How To:
-* Previewing
- * Working with images
- * Working with resources
- * Working with sample data
- * Working with Gorilla SDK
+* [Previewing]()
+ * [Working with images](/UXDivers/Gorilla-Player-Support/wiki/Working-with-images)
+ * [Working with resources]()
+ * [Working with sample data]()
+ * [Working with Gorilla SDK]()
  * Working with views
-* [Gorilla Player ports configuration](https://github.com/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
+* [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
  * Cannot connect to xamarin studio
