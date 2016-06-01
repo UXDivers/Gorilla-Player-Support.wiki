@@ -17,12 +17,15 @@
  * [Working with sample data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-sample-data)
  * [Working with Gorilla SDK](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK)
  * [Working with views](/UXDivers/Gorilla-Player-Support/wiki/Working-with-views)
+* [Working with Shared Projects]()
 * [Interacting with Xamarin Studio and Gorilla Player](/UXDivers/Gorilla-Player-Support/wiki/Interacting-with-Xamarin-Studio)
+* [Interacting with Visual Studio and Gorilla Player]()
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
  * Cannot connect to xamarin studio
  * Firewall issues
+ * [Gorilla Player on parallels issues](/UXDivers/Gorilla-Player-Support/issues/63#issuecomment-215474435)
 
 ## FAQs
  * Q: Where can I find the Gorilla log files?
