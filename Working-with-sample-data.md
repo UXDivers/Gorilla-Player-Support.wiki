@@ -6,7 +6,7 @@ Plain objects. Allows to instantiate a custom class form an assembly.
 
 ## Using SampleData.json
 
-A SampleData.json file can be defined at the root level of your XAML projects to control which data must be bound to the BindingContext of each page within the project.
+A **SampleData.json** file can be **defined at the root level of your XAML projects** to control which data must be bound to the BindingContext of each page within the project.
 
 The content of the file must be a JSON object, where each properties defines the sample data of a XAML page.
 
