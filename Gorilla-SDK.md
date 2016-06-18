@@ -48,7 +48,7 @@ In this case we are going to add Gorilla Player as part of our [Grial UI.Kit](ht
 Simply comment the default `LoadApplication(new App());` call and add this line to Android:
 
 ~~~
-LoadApplication (UXDivers.Gorilla.Player.Droid.Player.CreateApplication(
+LoadApplication (UXDivers.Gorilla.Droid.Player.CreateApplication(
     ApplicationContext, 
     new UXDivers.Gorilla.Config("Good Gorilla").RegisterAssemblyFromType<UXDivers.Artina.Shared.CircleImage>()));
 ~~~
@@ -56,7 +56,7 @@ LoadApplication (UXDivers.Gorilla.Player.Droid.Player.CreateApplication(
 ...and this line on iOS `AppDelegate.cs`:
 
 ~~~
-LoadApplication (UXDivers.Gorilla.Player.iOS.Player.CreateApplication( 
+LoadApplication (UXDivers.Gorilla.iOS.Player.CreateApplication( 
   new  UXDivers.Gorilla.Config("Good Gorilla").RegisterAssemblyFromType<UXDivers.Artina.Shared.CircleImage>()));
 ~~~
 
