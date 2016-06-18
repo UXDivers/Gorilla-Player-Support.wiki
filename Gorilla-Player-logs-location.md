@@ -29,5 +29,7 @@ This serverName is just a friendly name for your Gorilla server. In order to cha
 ~~~
 
 ***
-Important: Once you finish doing the diagnose, remove the `logLevel` attribute or set it back to `info` (the default value) to avoid the overhead of writing all those logs.
+
+**Important: Once you finish doing the diagnose, remove the `logLevel` attribute or set it back to `info` (the default value) to avoid the overhead of writing all those logs.**
+
 ***
