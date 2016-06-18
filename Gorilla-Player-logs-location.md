@@ -28,6 +28,8 @@ This serverName is just a friendly name for your Gorilla server. In order to cha
 {"serverName":"Gorilla on <YOUR_COMPUTER_NAME>", "logLevel":"debug"}
 ~~~
 
+Each time you changed the `logLevel` you will need to **restart Gorilla Player desktop app**, for the change to be taken into account.
+
 ***
 
 **Important: Once you finish doing the diagnose, remove the `logLevel` attribute or set it back to `info` (the default value) to avoid the overhead of writing all those logs.**
