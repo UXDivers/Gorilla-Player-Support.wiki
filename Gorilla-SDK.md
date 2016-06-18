@@ -43,7 +43,7 @@ In this case we are going to add Gorilla Player as part of our [Grial UI.Kit](ht
 
 4. Now it is time to add some code on `MainActivity.cs` (and `AppDelegate.cs`) to launch your application in Gorilla mode and start previewing things:
 
-![image](https://cloud.githubusercontent.com/assets/15996999/12695784/67b18cd8-c737-11e5-9e57-6e65a40fdb9d.png)
+![image](https://cloud.githubusercontent.com/assets/16000584/16170660/452a8634-3531-11e6-80f4-906fdd00612b.png)
 
 Simply comment the default `LoadApplication(new App());` call and add this line to Android:
 
