@@ -34,7 +34,7 @@ In this case we are going to add Gorilla Player as part of our [Grial UI.Kit](ht
 ### How to preview Grial custom renderers on Gorilla Player
 
 1. Open your Xamarin Studio with Grial solution
-2. Add [Gorilla Gorilla SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to Grial.iOS and Grial.Droid projects.
+2. Add [Gorilla Gorilla SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to platform specific projects (i.e. Grial.iOS and Grial.Droid).
 3. Next thing will be to add [`Gorilla.json`](https://goo.gl/BQ2jIn) at the root of the PCL project (Build action should be `None`). The file essentially states that all XAML references to elements within the assembly `UXDivers.Artina.Shared` should be considered valid. 
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695781/56d5c9d8-c737-11e5-8a8c-54e08a587fc0.png)
