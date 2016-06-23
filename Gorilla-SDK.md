@@ -12,7 +12,7 @@ There are two different ways of doing this:
 2. Extend the Gorilla Player solution (installed as part of Gorilla installation) by adding assemblies/fonts/resources you need there. For example, if in your apps you usually use [XLabs](https://github.com/XLabs/Xamarin-Forms-Labs) controls and [Prism](https://github.com/PrismLibrary/Prism), you might create a version of the Gorilla Player app which is capable of previewing standard XAML + XLabs controls + Prism. 
 
 For the former approach you need to:
-* Add [Gorilla Gorilla SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to  Xamarin.iOS and Xamarin.Android projects. Packages must be added only to those projects that are the entry point to your application (i.e. where the `LoadApplication` is performed). 
+* Add [Gorilla Player SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to  Xamarin.iOS and Xamarin.Android projects. Packages must be added only to those projects that are the entry point to your application (i.e. where the `LoadApplication` is performed). 
 * Instruct Gorilla to instantiate the application for you.
 * Register the new known assemblies in the configuration object (i.e. `Config`, see bellow) and enable their usage in XAML files through the `Gorilla.json`.
 
@@ -34,7 +34,7 @@ In this case we are going to add Gorilla Player as part of our [Grial UI.Kit](ht
 ### How to preview Grial custom renderers on Gorilla Player
 
 1. Open your Xamarin Studio with Grial solution
-2. Add [Gorilla Gorilla SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to platform specific projects that are the entry point to your application (i.e. Grial.iOS and Grial.Droid).
+2. Add [Gorilla Player SDK nuget](https://www.nuget.org/packages/UXDivers.GorillaPlayer.SDK/) packages to platform specific projects that are the entry point to your application (i.e. Grial.iOS and Grial.Droid).
 3. Next thing will be to add [`Gorilla.json`](https://goo.gl/BQ2jIn) at the root of the PCL project (Build action should be `None`). The file essentially states that all XAML references to elements within the assembly `UXDivers.Artina.Shared` should be considered valid. 
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12695781/56d5c9d8-c737-11e5-8a8c-54e08a587fc0.png)
