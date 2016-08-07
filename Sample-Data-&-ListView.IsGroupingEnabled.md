@@ -1,5 +1,3 @@
-## Sample Data & ListView.IsGroupingEnabled
-
 Gorilla supports specifying grouped data in the ```SampleData.json``` as required by a ```ListView``` with ```IsGroupingEnabled``` set to ```true```. In order to do so you must:
 * add an ```*``` at the end of name of the property that holds the list of groups
 * each group must have an list property called ```Items``` that contains the items in each group 
