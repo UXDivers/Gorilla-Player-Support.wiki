@@ -15,7 +15,9 @@ Consider the following ```ListView```, defined within a page called ```GroupedLi
     <DataTemplate>
       <ViewCell>
         <StackLayout Orientation="Horizontal" Padding="17,4">
-          <Label Text="{Binding Name}" VerticalOptions="Center" FontAttributes="Bold" />
+          <Label Text="{Binding Name}" 
+                 VerticalOptions="Center" 
+                 FontAttributes="Bold" />
         </StackLayout>
       </ViewCell>
     </DataTemplate>
@@ -27,7 +29,9 @@ Consider the following ```ListView```, defined within a page called ```GroupedLi
         <ContentView>
           <StackLayout Orientation="Horizontal" Padding="17,4">
             <Image Source="{Binding Photo}" />
-            <Label Text="{Binding FirstName}" VerticalOptions="Center" FontAttributes="Bold" />
+            <Label Text="{Binding FirstName}" 
+                   VerticalOptions="Center" 
+                   FontAttributes="Bold" />
           </StackLayout>
         </ContentView>
       </ViewCell>
@@ -73,3 +77,6 @@ The sample data to represents this structure would be as follows:
 
 The ```*``` at the end of ```Departments``` specified that this property contains groups. Also notice that each department has an ```Items``` collection with the employees. 
 
+**Note 1:** You can specify ```GroupDisplayBinding``` instead of specifying the ```GroupHeaderTemplate```. In the example above you could remove the group header template and set ```GroupDisplayBinding="{Binding Name}" ``` to get a similar result.
+
+**Note 2:** If you specify the ```GroupShortNameBinding``` property, make sure the bound property exists on each group and it is not ```null```, otherwise Gorilla will crash.
