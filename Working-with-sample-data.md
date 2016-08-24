@@ -1,7 +1,7 @@
 Sample data can be associated to the XAMLs files using one or a combination of the following mechanisms:
 
-SampleData.json. Provides a way to define the BindingContext of a XAML Page.
-JsonData class. Allows to define a custom object structure using JSON directly within you XAMLs files.
+* **SampleData.json**. Provides a way to define the BindingContext of a XAML Page.
+* **JsonData** class. Allows to define a custom object structure using JSON directly within you XAMLs files.
 Plain objects. Allows to instantiate a custom class form an assembly.
 
 ## Using SampleData.json
@@ -12,7 +12,7 @@ The content of the file must be a JSON object, where each properties defines the
 
 For example:
 
-Content of SampleData.json
+Content of **SampleData.json**
 
 ~~~
 {
@@ -26,40 +26,72 @@ Content of SampleData.json
 }
 ~~~
 
-Content of SampleDataFilePage.xaml
+Content of **SampleDataFilePage.xaml**
 
 ~~~
 <ContentPage ...>
-    <ContentPage.Content>
-            <ListView ItemsSource="{Binding .}">
-                <ListView.ItemTemplate>
-                    <DataTemplate>
-                        <ViewCell>
-                            ...
-                                <Label Text="{Binding Name}" VerticalOptions="Center" Grid.Column="1" />
-                                <Label Text="{Binding Age}" VerticalOptions="Center" Grid.Column="2"/>
-                                <Image Source="{Binding Photo}" HorizontalOptions="Center" Grid.Column="3"/>
-                            ...
-                        </ViewCell>
-                    </DataTemplate>
-                </ListView.ItemTemplate>
-            </ListView>
-    </ContentPage.Content>
+  <ContentPage.Content>
+    <ListView ItemsSource="{Binding .}">
+      <ListView.ItemTemplate>
+        <DataTemplate>
+          <ViewCell>
+            ...
+            <Label Text="{Binding Name}" VerticalOptions="Center" Grid.Column="1" />
+            <Label Text="{Binding Age}" VerticalOptions="Center" Grid.Column="2"/>
+            <Image Source="{Binding Photo}" HorizontalOptions="Center" Grid.Column="3"/>
+            ...
+         </ViewCell>
+        </DataTemplate>
+      </ListView.ItemTemplate>
+    </ListView>
+  </ContentPage.Content>
 </ContentPage>
 ~~~
 
-The example defines that the BindingContext of the page SampleDataFilePage.xaml must be an array with the data described above.
+The example defines that the BindingContext of the page **SampleDataFilePage.xaml** must be an array with the data described above.
 
-The XAML page can be identified by specifying:
+XAML pages within your project can be identified by specifying:
 
-* the file name (like SampleDataFilePage.xaml) or
+* the file name (like **SampleDataFilePage.xaml**) or
 * the path to the file relative to the project.
 
-For example, if the file SampleDataFilePage.xaml is within directories:
+For example, consider the following project structure:
 
-Samples/SampleData of the project, you can name the property Samples/SampleData/SampleDataFilePage.xaml or SampleDataFilePage.xaml.
+~~~
+Project
+  - SomeFolder
+     - A.xaml
+  - SomeOtherFolder
+     - A.xaml
+  - A.xaml
+~~~
 
-If both are present the one with the relative path will be used.
+If you want to provide sample data for the three ```A.xaml``` files at the same time you just write:
+
+~~~
+{
+	"A.xaml": {}
+}
+~~~
+
+If you want to target only ```SomeFolder\A.xaml``` you will need to do:
+
+~~~
+{
+	"SomeFolder\\A.xaml": {}
+}
+~~~
+
+If you want to target each file separately you will need to do:
+~~~
+{
+	"A.xaml": {},
+	"SomeFolder\\A.xaml": {},
+	"SomeOtherFolder\\A.xaml": {}
+}
+~~~
+
+Gorilla will choose the more specific path over the generic one. Therefore although both ```"A.xaml"``` and ```"SomeFolder\\A.xaml"``` will match ```SomeFolder\A.xaml``` the latter will be used.
 
 ## Using JsonData class
 
