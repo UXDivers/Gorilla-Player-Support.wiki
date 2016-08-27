@@ -1,0 +1,47 @@
+## Useful information
+
+Gorilla player consists on four main components:
+* **Desktop application**. Is a very thin application, that acts as a host for the Server component. You can interact with it through a tray icon in your Windows or Mac.
+* **Server component**. This server component is where the heart of Gorilla resides. The IDE addins will communicate with it to command which XAML files should be previewed. Also the server will command the Players to render your XAML as needed.
+* **Players**. One or more players deployed accoss your Android/iOS devices or simulators.
+* **IDE Addins**. VS or XS addins whose main role is to command what should be previewed.  
+
+Usually connectivity issues occurs between the server component and the players. The communication between desktop application and the players is using HTTP and WebSockets. Additionally, the server auto-discovery feature relies on UDP. By default Gorilla is configured to listen at port 9014 on your desktop machine and also uses UDP port 14578 for auto discolvery.
+
+### Server About Page
+
+The server component provides an about page that shows some useful information about the server. You can see it by visiting [http://localhost:9014](http://localhost:9014) in your faivorite browser from your desktop machine. You shoud see a page as the follwing: 
+
+![image](https://cloud.githubusercontent.com/assets/16000584/18027087/0e4a5d70-6c30-11e6-9c69-767019d85656.png)
+
+which contains information like: server version, server name, the ports where the server is listening and the network interfaces it is listening at. 
+
+### Configuration
+
+The ports Gorilla uses to communicate can be configured using the ```config.json``` file. Please check [this](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Gorilla-Player-Ports-configuration) article for more information.
+
+## Check: Server is Running
+
+First of all make sure the server is running by visiting the About Page at ```http://localhost:9014``` from your desktop browser. If you can't see the page probably it means Gorilla server component is not running or it is not using the default port (```9014```). 
+
+Things you can try:
+* Restart the host application. 
+  * Windows, right click the system tray icon and click Quit. Launch Gorilla again.
+  * Mac, click the Gorilla Icon in the menu bar and select Quit. Launch Gorilla again.
+* Verify ports configuration in the ```config.json```.
+
+## Check: Players reaches the Server
+
+One simple way to verify you can reach the server from your device is by visiting the About Page from the device. In order to do that you need to use the IP address of the server instead of ```localhost```. You can get the IP address your system configuration or in the About Page visited in the previous step. Once you have it go to http://<IP Address>:9014 in the device browser. 
+
+### Windows
+
+The Windows Firewall might not be allowing inbound requests done from your devices. In order to allow them open a command line (using Run as Administrator) and then enter the following commands:
+
+~~~
+netsh advfirewall firewall add rule name="Gorilla Player" dir=in action=allow protocol=TCP localport=9014
+netsh advfirewall firewall add rule name="Gorilla Player" dir=out action=allow protocol=TCP localport=9014  
+
+netsh advfirewall firewall add rule name="Gorilla Auto-discovery" dir=in action=allow protocol=UDP localport=14578  
+netsh advfirewall firewall add rule name="Gorilla Auto-discovery" dir=out action=allow protocol=UDP localport=14578  
+~~~
