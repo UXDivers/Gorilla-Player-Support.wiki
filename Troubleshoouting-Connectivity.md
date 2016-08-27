@@ -52,4 +52,10 @@ netsh advfirewall firewall add rule name="Gorilla Auto-discovery" dir=out action
 
 **Symptoms**: You are working with Gorilla SDK and you can't connect to the server from your Android devices. However, the Gorilla Player downloaded from the Google Play or manually deployed connects without a problem.
 
-**Solution**: Gorilla on Android requires the INTERNET permission to be set. Add the permission and redeploy Gorilla.
+**Solution**: Gorilla on Android requires the INTERNET permission to be set. 
+
+Steps:
+
+1. Select YourProject.Droid Project > Options > Android Application > Required Permissions
+2. Check: Internet > Ok
+3. Redeploy your App
