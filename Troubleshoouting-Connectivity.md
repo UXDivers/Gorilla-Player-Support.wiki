@@ -48,7 +48,9 @@ netsh advfirewall firewall add rule name="Gorilla Auto-discovery" dir=in action=
 netsh advfirewall firewall add rule name="Gorilla Auto-discovery" dir=out action=allow protocol=UDP localport=14578  
 ~~~
 
-# Android: Can't connect when using Gorilla SDK
+# Common problems
+
+## Android: Can't connect when using Gorilla SDK
 
 **Symptoms**: You are working with Gorilla SDK and you can't connect to the server from your Android devices. However, the Gorilla Player downloaded from the Google Play or manually deployed connects without a problem.
 
@@ -59,3 +61,9 @@ Steps:
 1. Select YourProject.Droid Project > Options > Android Application > Required Permissions
 2. Check: Internet > Ok
 3. Redeploy your App
+
+## Auto-discovery is not working on my physical device
+
+**Symptoms**: Your Gorilla server is working fine but when you deploy Gorilla Player to your physical devices or you download it from the store, auto-discovery is not working.
+
+**Solution**: Make sure that the server and the device are both connected to the same wireless router. Auto-discovery is based on UDP and UDP packages usually does not travel outside router network.
