@@ -23,7 +23,7 @@
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
- * [Connectivity Issues](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Troubleshoouting-Connectivity)
+ * [**Connectivity Issues**](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Troubleshoouting-Connectivity)
  * [Gorilla Player on parallels issues](/UXDivers/Gorilla-Player-Support/issues/63#issuecomment-215474435)
 
 ## FAQs
