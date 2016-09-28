@@ -23,7 +23,7 @@
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
- * [**Connectivity Issues**![](http://static.asiawebdirect.com/images/hot-icon.gif)](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Troubleshoouting-Connectivity)
+ * [**Connectivity Issues** ![image](https://cloud.githubusercontent.com/assets/15996999/18928497/c32535ce-8596-11e6-97c7-2138f59aa18b.png)](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Troubleshoouting-Connectivity)
  * [Gorilla Player on parallels issues](/UXDivers/Gorilla-Player-Support/issues/63#issuecomment-215474435)
 
 ## FAQs
