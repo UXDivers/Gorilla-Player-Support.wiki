@@ -23,8 +23,7 @@
 * [Gorilla Player ports configuration](/UXDivers/Gorilla-Player-Support-And-Issues/wiki/Gorilla-Player-Ports-configuration)
 
 ## Troubleshooting
- * Cannot connect to xamarin studio
- * Firewall issues
+ * [Connectivity Issues](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Troubleshoouting-Connectivity)
  * [Gorilla Player on parallels issues](/UXDivers/Gorilla-Player-Support/issues/63#issuecomment-215474435)
 
 ## FAQs
