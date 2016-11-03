@@ -6,9 +6,9 @@
 
 
 ## Getting Started:
-* [Instalation Overview](/UXDivers/Gorilla-Player-Support/wiki/Installation-Overview)
- * [Installing on Desktop](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Desktop)
- * [Installing on Devices](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Devices)
+* [Getting Started](/UXDivers/Gorilla-Player-Support/wiki/Getting-Started)
+* [Installing on Desktop](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Desktop)
+* [Installing on Devices](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Devices)
 
 ## How To:
 * [Previewing](/UXDivers/Gorilla-Player-Support/wiki/Previewing)
