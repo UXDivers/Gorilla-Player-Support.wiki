@@ -102,7 +102,7 @@ For example:
 ~~~
 <ContentPage
        ...
-       xmlns:common="clr-namespace:UXDivers.Artina.Player;assembly=UXDivers.Artina.Player.Common">
+       xmlns:common="clr-namespace:UXDivers.Gorilla;assembly=UXDivers.Gorilla.Common">
     <ContentPage.Resources>
         <ResourceDictionary>
             <common:JsonData x:Key="People">
