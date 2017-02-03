@@ -5,7 +5,7 @@
 ## Installation
  
 ### Windows Installation
-Run the **gorilla-player_0.9.1.exe** file. Windows will display a dialog asking for your permission to install Gorilla. In Windows 10 the dialog will look as follows:
+Run the **gorilla-player_X.X.X.exe** file. Windows will display a dialog asking for your permission to install Gorilla. In Windows 10 the dialog will look as follows:
 
 ![image](https://cloud.githubusercontent.com/assets/16000584/19962101/dd2b8d78-a194-11e6-9dc2-2d55a023432c.png)
 
