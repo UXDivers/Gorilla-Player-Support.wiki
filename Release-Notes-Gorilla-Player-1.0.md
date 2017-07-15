@@ -58,7 +58,7 @@ There are five main areas of improvements:
 
 Out of the box, Gorilla player can preview XAML that includes Xamarin Forms core elements + some popular libraries (e.g. Prism, FFImageLoad). When you need to render custom stuff like custom controls, custom renderers, custom converters you need to go through the Gorilla SDK path. Additionally, Gorilla will always try to preview the selected XAML even if there are elements unknown to him, which will be stripped out from the previewed page. Now Gorilla will show an notification each time it encounters something not known or that may require the SDK in order to be fully previewed.
 
-![image1.png](http://uxdivers.com/GorillaReleaseNotes/image1.png)
+![image](https://user-images.githubusercontent.com/16000584/28239683-5d8091d2-6948-11e7-85ff-d6435550e54e.png)
 
 The notification will be displayed for a couple of seconds and then it will automatically get hidden. If you tap the notification, you will have more details about the issue (as shown in the image on the right). 
 
@@ -66,7 +66,7 @@ This particular page (taken from Grial UIKit) uses a couple of custom controls +
 
 Using Gorilla SDK, all this issues would be solved and Gorilla will stop notifying as shown in the following image:
 
-![image2.png](http://uxdivers.com/GorillaReleaseNotes/image2.png)
+![image](https://user-images.githubusercontent.com/16000584/28239695-8132f700-6948-11e7-9639-a09918ca0a66.png)
 
 ### Missing design data notification
 
@@ -74,13 +74,14 @@ Most of the XAML pages define bindings to its data. Providing design-time data i
 
 The notification will like the following figures:
 
-![image3.png](http://uxdivers.com/GorillaReleaseNotes/image3.png)
+![image](https://user-images.githubusercontent.com/16000584/28239703-b5ec4186-6948-11e7-9f2b-017bc1fe796b.png)
+
 
 The **Missing Data** notification is displayed for a couple of seconds and then it will automatically hide. Tapping the notification will display detailed information about what is missing.  
 
 In the above sample it tells you that a binding to **Comments** was found in the XAML, but no design-time data was provided. As a result, if we scroll down to the bottom of the page we will see that there is a comment section not being displayed as shown in the next image, but is correctly displayed below that image when data is present:
 
-![image4.png](http://uxdivers.com/GorillaReleaseNotes/image4.png)
+![image](https://user-images.githubusercontent.com/16000584/28239706-bf4de6bc-6948-11e7-8238-516f76c4a040.png)
 
 This alert will stop showing up once the design-time data is provided. Currently, Gorilla will notify missing binding only for the first level bindings.
 
@@ -98,7 +99,7 @@ Previously, when you attempted to preview an empty page, Gorilla was just showin
 
 Now Gorilla will notify you showing something like this:
 
-![image5.png](http://uxdivers.com/GorillaReleaseNotes/image5.png)
+![image](https://user-images.githubusercontent.com/16000584/28239718-f2211050-6948-11e7-9d78-064e6476b7a4.png)
 
 ### Player UI redesigned
 
@@ -106,19 +107,19 @@ The UI of the mobile app was completely redesigned to simplify its usage and pro
 
 See a couple of screenshots below:
 
-![image6.png](http://uxdivers.com/GorillaReleaseNotes/image6.png)
+![image](https://user-images.githubusercontent.com/16000584/28239725-fefe978e-6948-11e7-982f-834afe105530.png)
 
 ### Setting apart the “Out of the Box Player” from the “SDK Player”
 
 Gorilla comes in two flavors: Gorilla “out of the box” Player and Gorilla SDK. Previous versions of Gorilla didn’t provide any hint about which of the flavors were being used which caused confusion most of the cases. In this new version each one has different base color and icons helping to clearly recognize which is in use:
 
-![image7.png](http://uxdivers.com/GorillaReleaseNotes/image7.png)
+![image](https://user-images.githubusercontent.com/16000584/28239736-1876970c-6949-11e7-9180-b26c261da370.png)
 
 ## Settings Page
 
 Gorilla settings can now be configured by tapping the gear icon on the top right corner of the toolbar through the Settings page:
 
-![image8.png](http://uxdivers.com/GorillaReleaseNotes/image8.png)
+![image](https://user-images.githubusercontent.com/16000584/28239737-214b7834-6949-11e7-9bfc-f180861d23f7.png)
 
 Through the Settings Page you can control:
 
@@ -199,7 +200,7 @@ In order to generate the design-time data for the view model you will need to
 - Find the class using the Solution Explorer
 - Right click it and select **Generate Designtime Data from this** (see image bellow).
 
-![image9-designtimecontextmenu.png](http://uxdivers.com/GorillaReleaseNotes/image9-designtimecontextmenu.png)
+![image](https://user-images.githubusercontent.com/16000584/28239739-2962fcd6-6949-11e7-9b9e-7fc48e2097a2.png)
 
 **Note 1**: You must successfully Build your project in order for this generation to work.
 
@@ -208,7 +209,7 @@ In order to generate the design-time data for the view model you will need to
 
 A new tool window will be displayed (Gorilla design-time data Helper) with the generated data. You might just copy the data to the clipboard and paste it into your ```DesignTimeData.json``` file, below the element ```ArticleViewPage.xaml```. That’s it! Now you have all the data needed to preview your page.
 
-![image10-designtimedataresult.png](http://uxdivers.com/GorillaReleaseNotes/image10-designtimedataresult.png)
+![image](https://user-images.githubusercontent.com/16000584/28239740-300b32b0-6949-11e7-93ff-879a5cb7ecdd.png)
 
 The tool not only helps by extracting the structure of the class but also populates it with data. It instantiates your class and try to extract the value of each property from the created instance. If no value is set by the property, a value is auto-generated for it. In the example above, all the data was defined in a static class.
 
@@ -234,13 +235,13 @@ It is possible to list all the devices connected to a given server and disconnec
 
 The About Page will look as in the following image:
 
-![image11-about-page.png](http://uxdivers.com/GorillaReleaseNotes/image11-about-page.png)
+![image](https://user-images.githubusercontent.com/16000584/28239741-37a0d64c-6949-11e7-9593-5fa4dbdf7442.png)
 
 As in previous versions of Gorilla, the About Page shows relevant information about your Gorilla Server.
 
 Now it also adds the “Connected Devices” button that once clicked will show a list of devices as shown in the following image:
 
-![image12-connected-devices.png](http://uxdivers.com/GorillaReleaseNotes/image12-connected-devices.png)
+![image](https://user-images.githubusercontent.com/16000584/28239743-3e9240e4-6949-11e7-9f10-720fbc4f54bb.png)
 
 It will display some useful information about each device (e.g. the version of the OS and the version of Gorilla installed on the device) and will give you the option to disconnect the device from the server.
 
@@ -308,11 +309,11 @@ Additionally, logging capabilities were added to the mobile app to better diagno
 
 By default the logger is configured in log level **Error** and to output the log to console, as shown in the following image:
 
-![image13-logging-settings.png](http://uxdivers.com/GorillaReleaseNotes/image13-logging-settings.png)
+![image](https://user-images.githubusercontent.com/16000584/28239745-47175344-6949-11e7-8890-46ff7f4daba3.png)
 
 **Log to Memory** option will store the log events in memory. Later the log can be viewed through the **View Log** option and also pushed to the server, as shown in the following image:
 
-![image14-logging-view-log.png](http://uxdivers.com/GorillaReleaseNotes/image14-logging-view-log.png)
+![image](https://user-images.githubusercontent.com/16000584/28239748-4def4fbe-6949-11e7-9ecb-a94e07dcb179.png)
 
 Once the log is pushed to the server it will be stored along with the regular server log.
 
