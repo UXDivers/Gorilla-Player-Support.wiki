@@ -15,6 +15,7 @@
  * [Working with images](/UXDivers/Gorilla-Player-Support/wiki/Working-with-images)
  * [Working with resources](/UXDivers/Gorilla-Player-Support/wiki/Working-with-resources)
  * [Working with design-time data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-design-time-data)
+ * [Design-time data and ListView.IsGroupingEnabled](/UXDivers/Gorilla-Player-Support/wiki/Design-time-data-&-ListView.IsGroupingEnabled)
  * [Working with Gorilla SDK](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK)
  * [Working with views](/UXDivers/Gorilla-Player-Support/wiki/Working-with-views)
 * Working with Shared Project
