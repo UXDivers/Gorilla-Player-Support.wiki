@@ -1,4 +1,4 @@
-Gorilla supports specifying grouped data in the ```SampleData.json``` as required by a ```ListView``` with ```IsGroupingEnabled``` set to ```true```. In order to do so you must:
+Gorilla supports specifying grouped data in the ```DesignTimeData.json``` as required by a ```ListView``` with ```IsGroupingEnabled``` set to ```true```. In order to do so you must:
 * add an ```*``` at the end of name of the property that holds the list of groups
 * each group must have an list property called ```Items``` that contains the items in each group 
 
@@ -37,12 +37,12 @@ Consider the following ```ListView```, defined within a page called ```GroupedLi
       </ViewCell>
     </DataTemplate>
   </ListView.ItemTemplate>
-</ListView>		
+</ListView>   
 ~~~
 
 The XAML expects groups data to be in a property called ```Departments```. In the group header we want to display the name of the group and for each item we want to display the employ's photo and first name. 
 
-The sample data to represents this structure would be as follows: 
+The design time data to represents this structure would be as follows: 
 
 ~~~
 "GroupedListView.xaml" : {
