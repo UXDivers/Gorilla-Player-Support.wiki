@@ -3,18 +3,20 @@
 Gorilla player consists on four main components:
 * **Desktop application**. Is a very thin application, that acts as a host for the Server component. You can interact with it through a tray icon in your Windows or Mac.
 * **Server component**. This server component is where the heart of Gorilla resides. The IDE addins will communicate with it to command which XAML files should be previewed. Also the server will command the Players to render your XAML as needed.
-* **Players**. One or more players deployed accoss your Android/iOS devices or simulators.
+* **Players**. One or more players deployed across your Android/iOS devices or simulators.
 * **IDE Addins**. VS or XS addins whose main role is to command what should be previewed.  
 
-Usually connectivity issues occurs between the server component and the players. The communication between desktop application and the players is using HTTP and WebSockets. Additionally, the server auto-discovery feature relies on UDP. By default Gorilla is configured to listen at port 9014 on your desktop machine and also uses UDP port 14578 for auto discolvery.
+Usually connectivity issues occurs between the server component and the players. The communication between desktop application and the players is using HTTP and WebSockets. Additionally, the server auto-discovery feature relies on UDP. By default Gorilla is configured to listen at port 9014 on your desktop machine and also uses UDP port 14578 for auto discovery.
 
 ## Server About Page
 
-The server component provides an about page that shows some useful information about the server. You can see it by visiting [http://localhost:9014](http://localhost:9014) in your faivorite browser from your desktop machine. You shoud see a page as the follwing: 
+The server component provides an about page that shows some useful information about the server. You can see it by visiting [http://localhost:9014](http://localhost:9014) in your favorite browser from your desktop machine. You should see a page as the following: 
 
-![image](https://cloud.githubusercontent.com/assets/16000584/18027087/0e4a5d70-6c30-11e6-9c69-767019d85656.png)
+![image](https://user-images.githubusercontent.com/16000584/28522293-cf0ace92-704d-11e7-9e08-3fd502b542f0.png)
 
 which contains information like: server version, server name, the ports where the server is listening and the network interfaces it is listening at. 
+
+Additionally, if you click in the **Connected Devices** you will see the list of the players currently connected to this instance of Gorilla.
 
 ## Configuration
 
