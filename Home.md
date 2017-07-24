@@ -14,7 +14,7 @@
 * [Previewing](/UXDivers/Gorilla-Player-Support/wiki/Previewing)
  * [Working with images](/UXDivers/Gorilla-Player-Support/wiki/Working-with-images)
  * [Working with resources](/UXDivers/Gorilla-Player-Support/wiki/Working-with-resources)
- * [Working with sample data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-sample-data)
+ * [Working with design-time data](/UXDivers/Gorilla-Player-Support/wiki/Working-with-design-time-data)
  * [Working with Gorilla SDK](/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK)
  * [Working with views](/UXDivers/Gorilla-Player-Support/wiki/Working-with-views)
 * Working with Shared Project
