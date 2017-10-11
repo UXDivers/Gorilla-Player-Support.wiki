@@ -1,12 +1,14 @@
-Gorilla 1.1.0.4 added support for localization that allows previewing you screens in different languages. Within Gorilla mobile app you can choose which language you want to use to preview your screen. The following animated image illustrates this:
+[Gorilla Player 1.1.0.4](https://github.com/UXDivers/Gorilla-Player-Support/releases/tag/v1.1.0.4) added support for localization which allows previewing you XAML pages in different languages. 
+
+Within your app compiled with Gorilla SDK and running you can choose which language you want to use to preview your XAML page as shown in the following image:
 
 ![localization-onedevice](https://user-images.githubusercontent.com/16000584/31352914-e60bf2d8-ad06-11e7-827c-4c4cfe942886.gif)
 
-Each device involved in the preview can control the language independently, therefore you can setup different devices in different language and preview in all of them simulstaneously.
+Each device involved in the preview can control the language independently, therefore you can set up different devices in different languages and preview in all of them simultaneously.
 
 ![localization-twodevices](https://user-images.githubusercontent.com/16000584/31352936-f8a028c4-ad06-11e7-9ca0-3c397288a18d.gif)
 
-Localizing your screens involves two aspects:
+Localizing your XAML pages involves two aspects:
 - Localizing strings within your XAML. 
 - Localizing your data.
 
@@ -16,7 +18,7 @@ Localization in Xamarin Forms is usually done using a markup extension as descri
 
 Previewing a localized XAML in Gorilla implies identifying the markup extension you use to localize your XAML files + identifying the `resx` file from where those strings are pulled. Once those two settings are in place, Gorilla will do the rest.
 
-Both of them can be configured through the `Gorilla.json` by defining the `localization` property. The following lines illustrates this:
+Both of them can be configured through the `Gorilla.json` by defining the `localization` property. The following lines illustrate this:
 
 ~~~
 {
