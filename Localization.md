@@ -1,6 +1,6 @@
-[Gorilla Player 1.1.0.4](https://github.com/UXDivers/Gorilla-Player-Support/releases/tag/v1.1.0.4) added support for localization which allows previewing you XAML pages in different languages. 
+[Gorilla Player 1.1.0.4](https://github.com/UXDivers/Gorilla-Player-Support/releases/tag/v1.1.0.4) added support for localization which allows previewing you XAML pages in different languages.
 
-When running your app [compiled with Gorilla SDK](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK) you can choose which language you want to use to preview your XAML page as shown in the following image:
+When running your app [compiled with Gorilla SDK](https://github.com/UXDivers/Gorilla-Player-Support/wiki/Gorilla-SDK) you can choose which language you want to use to preview your XAML page as shown in the following image from [Grial RTL fro Xamarin Forms](https://blog.uxdivers.com/2017/10/05/grial-2-5-brings-rtl-to-xamarin-forms/):
 
 ![localization-onedevice](https://user-images.githubusercontent.com/16000584/31352914-e60bf2d8-ad06-11e7-827c-4c4cfe942886.gif)
 
