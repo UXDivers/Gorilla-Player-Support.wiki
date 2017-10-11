@@ -38,10 +38,19 @@ Both of them can be configured through the `Gorilla.json` by defining the `local
 ~~~
 
 Localization is an object with two properties: 
-- `markupExtension` is used to identify the localization markup extension by providing the assembly, namespace and class name of the extension. Specifying the `name` is mandatory, meanwhile the `namespace` and `assembly` are optional. So if only the `name` property is specified, any markup extension with that name will be considered the localization markup extension. If the `namespace` property is specified, additionally it will check that the `clr-namespace` of the associated `xmlns` matches that specified namespace. In the same way, if the `assembly` property is specified it will check the assembly of the associated `xmlns` matches the specified assembly. By default, Gorilla assumes that the `resx` key is specified through the `Text` property of the markup extension. If a different property is used, its name can be specified using the `keyPropertyName`.
-- `resources` is used to identify the default `resx` where the strings resides. The `resx` is identified by specifying the name of the embedded resource id where the strings are (i.e. `resourceId` property) and the assembly where the `resx` is located (i.e. `assembly` property). The `resourceId`, as any embedded resource, is formed as follows 
+- `markupExtension` is used to identify the localization markup extension by providing the assembly, namespace and class name of the extension. 
+  - Specifying the `name` is mandatory, meanwhile the `namespace` and `assembly` are optional. 
+    - So if only the `name` property is specified, any markup extension with that name will be considered the localization markup extension. 
+    - If the `namespace` property is specified, additionally it will check that the `clr-namespace` of the associated `xmlns` matches that specified namespace. 
+    - In the same way, if the `assembly` property is specified it will check the assembly of the associated `xmlns` matches the specified assembly. 
+    - By default, Gorilla assumes that the `resx` key is specified through the `Text` property of the markup extension. If a different property is used, its name can be specified using the `keyPropertyName`.
 
-<Default Namespace of the Container Project>.<Folder Name>.<Name of the File>
+
+- `resources` is used to identify the default `resx` where the strings resides. 
+  - The `resx` is identified by specifying the name of the embedded resource id where the strings are (i.e. `resourceId` property) and the assembly where the `resx` is located (i.e. `assembly` property). The `resourceId`, as any embedded resource, is formed as follows: 
+
+    ```<Default Namespace of the Container Project>.<Folder Name>.<Name of the File>```
+
 
 In the example above, the default namespace is `UXDivers.Artina.Grial`, and the `resx` file name is `AppResources` and is located within folder `Resx`. Please notice that `resourceId` should not include the extension (`.resx`). 
 
@@ -51,12 +60,14 @@ Finally, the property `defaultCulture` allows to specify the name of the culture
 
 Design time data can be localized by specifying culture specific `DesignTimeData.json` files, following the same convention used by `resx`s. For example, in order to specify design time data for English, Spanish, Hebrew from Israel the following files must be defined:
 
-~~~
+```
+
 Project
  |_ DesginTimeData.json
  |_ DesginTimeData.es.json
  |_ DesginTimeData.he-IL.json
-~~~
+
+```
 
 In the example `DesginTimeData.json` contains the default design time data and is assumed to be English. `DesginTimeData.es.json` will be used when Spanish is set and `DesginTimeData.he-IL.json` when Hebrew is set.
 
