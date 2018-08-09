@@ -69,3 +69,8 @@ Steps:
 **Symptoms**: Your Gorilla server is working fine but when you deploy Gorilla Player to your physical devices or you download it from the store, auto-discovery is not working.
 
 **Solution**: Make sure that the server and the device are both connected to the same wireless router. Auto-discovery is based on UDP and UDP packages usually does not travel outside router network.
+
+## Windows 10: Gorilla player does not connect to server even if connections allowed in the firewall
+
+**Solution**: Windows 10 has a feature to block connections even if allowed in the firewall. See the screenshot below to fix it.
+![](https://user-images.githubusercontent.com/2345363/43892761-fa521f56-9c20-11e8-83bc-657bde9c8f2d.png)
