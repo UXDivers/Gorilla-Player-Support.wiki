@@ -1,4 +1,4 @@
-#Previewing within a Navigation Page
+
 
 By default Gorilla previews pages without using any sort of page container, e.g. Navigation Page. Since Gorilla version 0.9.1.2 it is possible to specify which pages should be previewed within a Navigation Page. That way you get a precise preview of how your app will look like and you can also see stuff like the page `Title` or `ToolbarItem`.
 
