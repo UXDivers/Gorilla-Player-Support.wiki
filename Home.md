@@ -4,11 +4,11 @@
 
 ![g3337](https://cloud.githubusercontent.com/assets/15996999/11622510/37291994-9ca5-11e5-9c8f-40028f30a8b5.png)
 
+Please read the blog post [Gorilla Player: A Tool to Craft Beautiful XAML UIs for Xamarin.Forms](https://blog.xamarin.com/gorilla-player-a-tool-to-craft-beautiful-xaml-uis-for-xamarin-forms/) for a comprehensive overview of how Gorilla Player works.
 
 ## Getting Started:
 * [Getting Started](/UXDivers/Gorilla-Player-Support/wiki/Getting-Started)
 * [Installing on Desktop](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Desktop)
-* [Installing on Devices](/UXDivers/Gorilla-Player-Support/wiki/Installing-on-Devices)
 
 ## How To:
 * [Previewing](/UXDivers/Gorilla-Player-Support/wiki/Previewing)
